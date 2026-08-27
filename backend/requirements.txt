@@ -1,0 +1,11 @@
+# Runtime deps for FastAPI quantum lab API (main.py)
+fastapi
+uvicorn[standard]
+qiskit
+qiskit-aer
+pennylane
+scipy
+numpy
+slowapi
+scikit-learn
+pydantic-settings
